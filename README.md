@@ -7,6 +7,8 @@ the alarm cannot be turned off until the user successfully completes several min
 
 The application combines productivity, entertainment, and game mechanics to help users wake up and stay focused.
 
+Group name:SE-2514
+Group members:Aruzhan Imanmdiyeva,Ulzhan Askar
 ---
 
 # 🎮 Features
