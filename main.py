@@ -41,7 +41,7 @@ class AlarmClock:
 
         tk.Label(
             root,
-            text="AI Sleep Destroyer 😈",
+            text="Sleep Destroyer 😈",
             font=("Arial", 11),
             fg="white",
             bg="#121212"
