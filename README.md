@@ -69,7 +69,7 @@ WakeUp.exe/
 
 ## Step 1 — Clone the Repository
 
-git clone https://github.com/your-username/wakeup-exe.git
+git clone https://github.com/aruzhanimanmadieva/Smart-alarm-clock.project.git
 
 ## Step 2 — Open the Project Folder
 
