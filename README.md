@@ -179,7 +179,8 @@ This modular structure improves readability, maintainability, and code organizat
 # 📸 Screenshots
 
 - Main window
-  <img width="1834" height="1019" alt="image" src="https://github.com/user-attachments/assets/c3c9d51a-dc66-4f92-a303-cc507e3f3b58" />
+  <img width="657" height="706" alt="image" src="https://github.com/user-attachments/assets/4542ca37-096b-4d4e-9f99-81cfb4abba25" />
+
 
 - Alarm setup screen
   <img width="650" height="692" alt="image" src="https://github.com/user-attachments/assets/874070c5-8d16-4e59-9a28-2a4b5a43abcd" />
